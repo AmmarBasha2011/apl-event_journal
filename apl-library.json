@@ -1,0 +1,20 @@
+{
+  "name": "event_journal",
+  "package": "event-journal",
+  "version": "1.0.0",
+  "title": "مكتبة event_journal للغة APL",
+  "description": "مكتبة event_journal للغة APL. كلمات عربية للغة APL تلف حزمة event_journal.",
+  "entry": "event_journal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "event-journal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "event_journal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-event_journal"
+}
