@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة event_journal للغة APL
 
 مكتبة event_journal للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `event_journal`.
